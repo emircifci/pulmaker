@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gizlilik Politikası - Pulmaker</title>
+    <style>
+:root {
+    --navy: #0F172A;
+    --deep-navy: #020617;
+    --gold: #D4AF37;
+    --light-gold: #FEF08A;
+    --text-white: #F8FAFC;
+    --text-gray: #94A3B8;
+    --glass: rgba(255, 255, 255, 0.03);
+    --glass-border: rgba(255, 255, 255, 0.1);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+body {
+    background-color: var(--deep-navy);
+    color: var(--text-white);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+/* Navbar */
+nav {
+    padding: 2rem 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 900;
+    letter-spacing: 2px;
+    color: var(--gold);
+    text-decoration: none;
+}
+
+.nav-links a {
+    color: var(--text-gray);
+    text-decoration: none;
+    margin-left: 2rem;
+    font-size: 0.9rem;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--gold);
+}
+
+/* Hero Section */
+.hero {
+    padding: 6rem 0;
+    display: flex;
+    align-items: center;
+    gap: 4rem;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.hero-image {
+    flex: 1;
+    position: relative;
+}
+
+.hero-image img {
+    width: 100%;
+    border-radius: 30px;
+    box-shadow: 0 30px 60px rgba(0,0,0,0.5);
+    border: 1px solid var(--glass-border);
+}
+
+h1 {
+    font-size: 4rem;
+    line-height: 1.1;
+    margin-bottom: 1.5rem;
+    font-weight: 900;
+}
+
+.highlight {
+    background: linear-gradient(to right, var(--gold), var(--light-gold));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero p {
+    font-size: 1.25rem;
+    color: var(--text-gray);
+    margin-bottom: 2.5rem;
+}
+
+.btn {
+    display: inline-block;
+    padding: 1rem 2.5rem;
+    border-radius: 12px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.3s;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #B8860B, #D4AF37, #FFD700);
+    color: var(--navy);
+    box-shadow: 0 10px 20px rgba(212, 175, 55, 0.2);
+}
+
+.btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 30px rgba(212, 175, 55, 0.4);
+}
+
+/* Legal Pages Styling */
+.legal-content {
+    padding: 6rem 0;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.legal-content h2 {
+    margin: 2rem 0 1rem;
+    color: var(--gold);
+}
+
+.legal-content p, .legal-content li {
+    color: var(--text-gray);
+    margin-bottom: 1rem;
+}
+
+footer {
+    padding: 4rem 0;
+    border-top: 1px solid var(--glass-border);
+    text-align: center;
+    font-size: 0.9rem;
+    color: var(--text-gray);
+}
+
+.footer-links {
+    margin-bottom: 1rem;
+}
+
+.footer-links a {
+    color: var(--text-gray);
+    text-decoration: none;
+    margin: 0 1rem;
+}
+
+.footer-links a:hover {
+    color: var(--gold);
+}
+
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 4rem 0;
+    }
+    h1 {
+        font-size: 3rem;
+    }
+}
+</style>
+</head>
+<body>
+    <div class="container">
+        <nav>
+            <a href="index.html" class="logo">PULMAKER</a>
+            <div class="nav-links">
+                <a href="index.html">Ana Sayfa</a>
+                <a href="support.html">Destek</a>
+            </div>
+        </nav>
+
+        <section class="legal-content">
+            <h1>Gizlilik Politikası</h1>
+            <p>Son Güncelleme: 12 Mayıs 2026</p>
+
+            <h2>1. Veri Toplama</h2>
+            <p>Pulmaker uygulaması, kullanıcıların kişisel verilerini (isim, e-posta, telefon vb.) toplamaz. Uygulama tamamen anonim olarak kullanılabilir.</p>
+
+            <h2>2. Fotoğraflar ve Medya</h2>
+            <p>Uygulama, pul oluşturabilmeniz için fotoğraf galerinize veya kameranıza erişim izni ister. İşlenen fotoğraflar tamamen cihazınızda kalır; herhangi bir sunucuya yüklenmez veya üçüncü taraflarla paylaşılmaz.</p>
+
+            <h2>3. Yerel Saklama</h2>
+            <p>Oluşturduğunuz pullar ve uygulama ayarları cihazınızın yerel depolama alanında saklanır. Uygulamayı sildiğinizde bu veriler de silinebilir.</p>
+
+            <h2>4. Uygulama İçi Satın Alımlar</h2>
+            <p>Ömür Boyu Pro üyeliği satın alımları Apple App Store üzerinden gerçekleştirilir. Ödeme bilgileriniz Apple tarafından güvenli bir şekilde işlenir; biz bu bilgilere erişemeyiz.</p>
+
+            <h2>5. İletişim</h2>
+            <p>Gizlilik politikamız hakkında sorularınız için destek sayfamız üzerinden bizimle iletişime geçebilirsiniz.</p>
+            
+            <hr style="border: 0; border-top: 1px solid var(--glass-border); margin: 3rem 0;">
+            
+            <h1>Privacy Policy (English)</h1>
+            <h2>1. Data Collection</h2>
+            <p>Pulmaker does not collect personal data. The app can be used anonymously.</p>
+
+            <h2>2. Photos and Media</h2>
+            <p>Photos processed in the app remain strictly on your device. We do not upload your images to any servers or share them with third parties.</p>
+
+            <h2>3. Local Storage</h2>
+            <p>All created stamps are stored locally on your device.</p>
+
+            <h2>4. In-App Purchases</h2>
+            <p>Transactions are handled securely by Apple via the App Store.</p>
+        </section>
+
+        <footer>
+            <p>&copy; 2026 Pulmaker. Tüm hakları saklıdır.</p>
+        </footer>
+    </div>
+</body>
+</html>
